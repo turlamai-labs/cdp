@@ -2,7 +2,7 @@
 
 [English](README.md) · **中文**
 
-[![CI](https://github.com/turlamai/cdp/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai/cdp/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/turlamai-labs/cdp/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai-labs/cdp/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 `cdp` 从 Racket 驱动机器上已有的 Chromium 系浏览器（Chrome、Edge、Chromium）的 **Chrome DevTools Protocol**：用一次性 profile 无头启动、附着到页面、执行 JavaScript、导航、等待、截图，以及带自定义页眉页脚打印 PDF（纯 `--print-to-pdf` 开关做不到的事）。
 
@@ -59,7 +59,7 @@ raco setup --check-pkg-deps -l cdp
 ```
 
 CI 在 Linux、macOS、Windows 上检查这些步骤。`cdp` 是公开的 `require` 模块路径；运行时只需要浏览器，不需要 npm、Playwright 或捆绑的 Chromium。如发现问题，请在
-[GitHub Issues](https://github.com/turlamai/cdp/issues)
+[GitHub Issues](https://github.com/turlamai-labs/cdp/issues)
 提交浏览器名称与版本以及最小复现脚本。
 
 ## 许可证

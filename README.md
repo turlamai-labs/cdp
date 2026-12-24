@@ -2,7 +2,7 @@
 
 **English** · [中文](README.zh-CN.md)
 
-[![CI](https://github.com/turlamai/cdp/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai/cdp/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/turlamai-labs/cdp/actions/workflows/ci.yml/badge.svg)](https://github.com/turlamai-labs/cdp/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 `cdp` drives the **Chrome DevTools Protocol** of the Chromium-based
 browser already on the machine — Chrome, Edge or Chromium — from
@@ -82,7 +82,7 @@ These steps are covered by the Linux/macOS/Windows CI matrix. Racket
 module path `cdp` is the public API; at runtime only the browser is
 needed, never npm, Playwright or a bundled Chromium. For bugs, submit
 the browser name and version plus a minimal script to
-[GitHub Issues](https://github.com/turlamai/cdp/issues).
+[GitHub Issues](https://github.com/turlamai-labs/cdp/issues).
 
 ## License
 

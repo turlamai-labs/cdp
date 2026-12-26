@@ -7,7 +7,7 @@
 @(define cdp-eval (make-base-eval #:lang 'racket/base '(require cdp)))
 
 @title[#:tag "cdp"]{cdp: Chrome DevTools Protocol}
-@author{turinglambdaai}
+@author{TurLamAI}
 
 @defmodule[cdp]
 

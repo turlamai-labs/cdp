@@ -2,7 +2,7 @@
 ;; End-to-end against the system browser: launch headless, evaluate,
 ;; navigate, screenshot and print to PDF. Skipped (with a note) when no
 ;; Chromium-based browser is installed.
-(require rackunit racket/file racket/list racket/string "../main.rkt")
+(require rackunit racket/file racket/list racket/string "../cdp/main.rkt")
 
 (define browser (find-browser))
 

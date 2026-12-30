@@ -2,7 +2,7 @@
 ;; WebSocket client against a loopback echo server speaking RFC 6455:
 ;; the server verifies that client frames are masked, answers the
 ;; handshake with the right accept key, and can ping or fragment.
-(require rackunit racket/list racket/match racket/tcp racket/string racket/port "../websocket.rkt")
+(require rackunit racket/list racket/match racket/tcp racket/string racket/port "../cdp/websocket.rkt")
 
 (define (read-n in n)
   (define b (make-bytes n))

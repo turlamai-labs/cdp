@@ -1,5 +1,7 @@
 #lang info
 
+(define name "cdp")
+
 (define version "0.1")
 ;; Multi-collection package shape: the collection is the `cdp/` subdirectory.
 (define collection 'multi)

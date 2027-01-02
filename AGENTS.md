@@ -13,7 +13,7 @@ raco pkg install --auto --link "$(pwd)"
 raco test -p cdp
 ```
 
-`cdp/test/cdp-test.rkt` 与 quickstart 需要机器上有 Chrome/Edge/Chromium，没有则跳过并提示。调试协议时设 `CDP_DEBUG=1`，指定浏览器用 `CDP_BROWSER`。
+`cdp-test/cdp-test.rkt` 与 quickstart 需要机器上有 Chrome/Edge/Chromium，没有则跳过并提示。调试协议时设 `CDP_DEBUG=1`，指定浏览器用 `CDP_BROWSER`。
 
 ## 验证与发版
 

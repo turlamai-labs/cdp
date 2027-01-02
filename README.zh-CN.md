@@ -46,7 +46,7 @@ raco pkg install cdp
 ## API 文档与开发
 
 客户端、启动选项、打印参数、浏览器发现以及 WebSocket 层请查阅
-[Scribble API 文档](cdp/scribblings/cdp.scrbl)。
+[Scribble API 文档](cdp-doc/scribblings/cdp.scrbl)。
 [独立入门示例](cdp/examples/quickstart.rkt)渲染页面、读取标题、截图并打印带页码页脚的 PDF；未安装浏览器时跳过并提示。
 
 安装 Racket、`raco` 和任一 Chromium 系浏览器后，在仓库根目录运行：

@@ -61,7 +61,7 @@ exported so tests can act as the server.
 
 ## API documentation and development
 
-The [Scribble API reference](cdp/scribblings/cdp.scrbl) defines the
+The [Scribble API reference](cdp-doc/scribblings/cdp.scrbl) defines the
 client, launch options, the printing parameters, browser discovery and
 the WebSocket layer. The [executable
 quickstart](cdp/examples/quickstart.rkt) renders a page, reads its

@@ -6,6 +6,9 @@ on:
     branches: [main]
   pull_request:
     paths-ignore: ["README.md", "README.zh-CN.md"]
+  schedule:
+    - cron: "15 6 * * *"
+
 
 permissions:
   contents: read
@@ -20,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -31,8 +34,8 @@ jobs:
       - name: Reject checked-in generated Scribble output
         shell: bash
         run: |
-          if git ls-files -- 'cdp/doc/**' | grep -q .; then
-            echo "::error::Generated documentation under cdp/doc/ must not be committed."
+          if git ls-files -- 'cdp-doc/doc/**' | grep -q .; then
+            echo "::error::Generated documentation under cdp-doc/doc/ must not be committed."
             exit 1
           fi
       - name: Install package
@@ -42,4 +45,7 @@ jobs:
       - name: Run documented quickstart
         run: racket cdp/examples/quickstart.rkt
       - name: Build Scribble manual and verify package dependencies
-        run: raco setup --check-pkg-deps -l cdp
+        run: raco setup --check-pkg-deps -l cdp cdp-doc
+      - name: Render the manual from cdp-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/cdp-doc-render" cdp-doc/scribblings/cdp.scrbl

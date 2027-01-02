@@ -10,4 +10,4 @@
 (define pkg-desc "Chrome DevTools Protocol client in pure Racket: hand-written WebSocket, browser discovery, headless launch, evaluate/navigate/screenshot/print-to-PDF")
 (define pkg-authors '("turlamai"))
 (define license 'MIT)
-(define test-omit-paths '("cdp/scribblings"))
+(define test-omit-paths '("cdp-doc"))
